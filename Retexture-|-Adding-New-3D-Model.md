@@ -50,3 +50,24 @@ class newKeycardDoorRetexture: land_evg_door_NWAF01
 	hiddenSelectionsMaterials[] = {"superCoolRetexture\Data\Textures\newKeycardDoorMaterial.rvmat"};
 };
 ```
+
+# Adding new 3D model
+In order to add a new 3D model, you need to follow the same procedure as you would to create a new item/door. 
+
+In case of Keycard Door you need to inherit it from **EVG_KeycardDoor** class.
+```cpp
+...
+class EVG_KeycardDoor;
+class land_new_keycard_door: EVG_KeycardDoor
+{
+...
+```
+
+If you want to add new Keycard or Keycard Holder you can add Keycard inventorySlot/attachments (optional, Keycard/Holder will work without them)
+```cpp
+//Keycard
+inventorySlot[] = {"KeycardHolder1","KeycardHolder2","KeycardHolder3","KeycardHolder4","KeycardHolder5","KeycardHolder6"};
+
+//Keycard Holder
+attachments[] = {"KeycardHolder1","KeycardHolder2","KeycardHolder3","KeycardHolder4","KeycardHolder5","KeycardHolder6"};
+```
