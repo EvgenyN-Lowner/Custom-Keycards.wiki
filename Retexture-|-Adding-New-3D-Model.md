@@ -11,7 +11,6 @@ For a key card retexture you need **evg_keycards_base** class / For a holder ret
 ```cpp
 class CfgVehicles
 {
-	class EVG_KeycardDoor;
 	class evg_keycards_base;
 	class evg_keycards_holder_base;
 };
