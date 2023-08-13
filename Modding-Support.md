@@ -13,10 +13,10 @@ void OnKeycardDoorClose(int index) {}
 // With this function you can check, if current Keycard Door can be opened with 'className' ItemBase
 bool IsRightKeycard(string className) {}
  
-// This function will open Keycard Door for 'autoCloseTime' seconds -> will call 'OnKeycardDoorClose()'
+// This function will open Keycard Door for 'doorAutoCloseTime' seconds -> will call 'OnKeycardDoorClose()'
 // This function was made specially for other mod support. Its never used anywhere in Custom Keycards mod.
 // You can add this function to your AI Bot logic, so bots will open door for 'autoCloseTime'
-void OpenKeycardDoor(int index, int autoCloseTime = 0) {}
+void OpenKeycardDoor(int index, int doorAutoCloseTime= 0) {}
 
 // Returns 'true' if building is Keycard Door
 bool IsKeycardDoor() {}
