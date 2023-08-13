@@ -23,10 +23,30 @@
 
 **evg_outsideDoor | evg_outsideDoor_Double**
 * evg_outsideDoor
+* evg_codeLock
 
 **evg_outsideDoor_Wall1 | evg_outsideDoor_Wall2 | evg_outsideDoor_DoubleWall1 | evg_outsideDoor_DoubleWall1**
 * evg_outsideDoor
+* evg_codeLock
 * evg_outsideDoor_Outline
+
+**evg_barDoor | evg_barDoor_Double**
+* evg_barDoor
+* evg_codeLock
+
+**evg_barDoor_Wall1 | evg_barDoor_Wall2 | evg_barDoor_DoubleWall1 | evg_barDoor_DoubleWall1**
+* evg_barDoor
+* evg_codeLock
+* evg_barDoor_Outline
+
+**evg_gate**
+* evg_gate
+
+**evg_gate_Wall1| evg_gate_Wall2**
+* evg_gate
+* evg_gateCodeLock
+* evg_gateWall
+* evg_gateRoller
 
 # Keycard/Holder Retexture
 
