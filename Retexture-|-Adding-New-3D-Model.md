@@ -1,4 +1,4 @@
-# v4 Hidden Selections List
+# Hidden Selections List
 
 **evg_simpleDoor1 | evg_simpleDoor1_Double**
 * evg_simpleDoor1
@@ -108,6 +108,12 @@ In case of Keycard Door you need to inherit it from **EVG_KeycardDoor** class.
 ...
 class EVG_KeycardDoor;
 class land_new_keycard_door: EVG_KeycardDoor
+{
+...
+
+...
+class EVG_KeycardGate;
+class land_new_keycard_gate: EVG_KeycardGate
 {
 ...
 ```
