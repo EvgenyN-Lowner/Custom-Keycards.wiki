@@ -1,16 +1,6 @@
 # General
-Since version 3.2, Custom Keycards has functions that you can use/modify in your addons/mods.
 
-Mod has `#define Evg_CustomKeycards`, so you can easily make #ifdef
-```cpp
-#ifdef Evg_CustomKeycards
-...
-#else
-...
-#endif
-```
-
-Custom Keycards uses `EVG_KeycardDoor` class for doors logic -> `class EVG_KeycardDoor extends BuildingSuper`. So technically its a building with 1 door -> it uses all vanilla `OpenDoor()` `CloseDoor()` `UnlockDoor()` `LockDoor()` functions.
+Custom Keycards uses `EVG_KeycardDoor` class for doors logic -> `class EVG_KeycardDoor extends BuildingSuper`. So technically its a building with 1 door, so it uses all vanilla `OpenDoor()` `CloseDoor()` `UnlockDoor()` `LockDoor()` functions.
 
 ```cpp
 // This function called every time you swipe right keycard
