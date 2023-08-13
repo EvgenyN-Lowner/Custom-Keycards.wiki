@@ -59,3 +59,15 @@ int GetNotifyTime() {}
 // Send Notification to ALL players with text, title, image and time. Can be called only from EVG_KeycardDoor class
 protected void Keycards_PlayNotificationAlert(string text = "", string title = "", string pathToEdds = "", int seconds = 10) {}
 ```
+
+Also Custom Keycards has Gates -> `EVG_KeycardGate`. Keycard Gates use different open/close sounds, that can be configured even in default `EVG_KeycardDoor`
+```cpp
+class EVG_KeycardGate extends EVG_KeycardDoor
+{
+	void EVG_KeycardGate()
+	{
+		OpenSound = "KeycardGate_Open";
+		CloseSound = "KeycardGate_Close";
+	}
+}
+```
