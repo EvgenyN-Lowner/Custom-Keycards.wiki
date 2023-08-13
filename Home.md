@@ -10,3 +10,5 @@ Go to any Page on the right for more info.
 [Discord](https://discord.gg/SZqpyX3heE)
 
 [Lowner.dev](https://lowner.dev/2022/09/08/custom-keycards/)
+
+![Imaging checking someones README.md raw text...](https://i.imgur.com/5ShSFVt.jpg) 
