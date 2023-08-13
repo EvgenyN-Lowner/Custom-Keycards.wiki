@@ -1,3 +1,33 @@
+# v4 Hidden Selections List
+
+**evg_simpleDoor1 | evg_simpleDoor1_Double**
+* evg_simpleDoor1
+
+**evg_simpleDoor1_Wall1 | evg_simpleDoor1_Wall2 | evg_simpleDoor1_DoubleWall1 | evg_simpleDoor1_DoubleWall1**
+* evg_simpleDoor1
+* evg_simpleDoor1_Outline
+
+**evg_simpleDoor2 | evg_simpleDoor2_Double**
+* evg_simpleDoor2
+
+**evg_simpleDoor2_Wall1 | evg_simpleDoor2_Wall2 | evg_simpleDoor2_DoubleWall1 | evg_simpleDoor2_DoubleWall1**
+* evg_simpleDoor2
+* evg_simpleDoor2_Outline
+
+**evg_simpleDoor3 | evg_simpleDoor3_Double**
+* evg_simpleDoor3
+
+**evg_simpleDoor3_Wall1 | evg_simpleDoor3_Wall2 | evg_simpleDoor3_DoubleWall1 | evg_simpleDoor3_DoubleWall1**
+* evg_simpleDoor3
+* evg_simpleDoor3_Outline
+
+**evg_outsideDoor | evg_outsideDoor_Double**
+* evg_outsideDoor
+
+**evg_outsideDoor_Wall1 | evg_outsideDoor_Wall2 | evg_outsideDoor_DoubleWall1 | evg_outsideDoor_DoubleWall1**
+* evg_outsideDoor
+* evg_outsideDoor_Outline
+
 # Keycard/Holder Retexture
 
 In order to retexture Keycard/Door/Holder, you will need ready-made Keycard/Door/Holder texture. You can make this texture in any image editor convenient for you, using the "templates" that can be downloaded from [this repository.](https://github.com/EvgenyN-Lowner/Custom-Keycards)
