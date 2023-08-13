@@ -2,6 +2,7 @@
 
 Custom Keycards uses `EVG_KeycardDoor` class for doors logic -> `class EVG_KeycardDoor extends BuildingSuper`. So technically its a building with 1 door, so it uses all vanilla `OpenDoor()` `CloseDoor()` `UnlockDoor()` `LockDoor()` functions.
 
+Here is `EVG_KeycardDoor` class main functions:
 ```cpp
 // This function called every time you swipe right keycard
 void OnKeycardDoorOpen(int index) {}
