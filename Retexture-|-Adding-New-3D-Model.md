@@ -42,7 +42,7 @@
 **evg_gate**
 * evg_gate
 
-**evg_gate_Wall1| evg_gate_Wall2**
+**evg_gate_Wall1 | evg_gate_Wall2**
 * evg_gate
 * evg_gateCodeLock
 * evg_gateWall
