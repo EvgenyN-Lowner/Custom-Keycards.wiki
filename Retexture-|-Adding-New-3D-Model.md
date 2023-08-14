@@ -92,9 +92,10 @@ class newKeycardHolder: evg_keycards_holder_base
 # Door Retexture
 For a door retexture you need **Keycard Door ClassName**. They can be found in **classnames.txt** in **.INFO folder**. For this example I will use **land_evg_door_NWAF01** Keycard Door for retexture. You will need path to your new texture and material.
 ```cpp
-class newKeycardDoorRetexture: land_evg_door_NWAF01
+class newKeycardDoorRetexture: evg_simpleDoor1_Wall1
 {
 	scope = 1;
+        hiddenSelections[] = {"evg_simpleDoor1","evg_simpleDoor1_Outline"};
 	hiddenSelectionsTextures[] = {"superCoolRetexture\Data\Textures\newKeycardDoorTexture.paa"};
 	hiddenSelectionsMaterials[] = {"superCoolRetexture\Data\Textures\newKeycardDoorMaterial.rvmat"};
 };
