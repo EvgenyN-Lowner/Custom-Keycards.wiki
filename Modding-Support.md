@@ -54,7 +54,7 @@ bool GetEnableCloseSound() {}
 // Returns Location string for Notifications
 string GetLocation() {}
 // Returns Notifications time
-int GetNotifyTime() {}
+float GetNotifyTime() {}
 
 // Send Notification to ALL players with text, title, image and time. Can be called only from EVG_KeycardDoor class
 protected void Keycards_PlayNotificationAlert(string text = "", string title = "", string pathToEdds = "", int seconds = 10) {}
