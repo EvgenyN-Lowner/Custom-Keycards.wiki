@@ -4,7 +4,7 @@ You can create an infinite number of `.json` files with different names in the `
 ## Creating Loot Table in game
 To simplify the creation of Loot Tables, the `EVG_LootCrateHelper` crate has been added to the mod. To create Loot Table, put the items you want (with attachments and cargo) into this crate, then pick up the `EVG_CustomKeycardsHelper`. You will be given the action to create a Loot Table, once used, the Loot Table will be **automatically generated** and copied to your `clipboard`.
 
-Video of creating new Loot Table using EVG_LootCrateHelper and EVG_CustomKeycardsHelper.
+Video of creating new Loot Table using [EVG_LootCrateHelper and EVG_CustomKeycardsHelper](https://youtu.be/IVrJTSzfVAk).
 
 ## Editing Config File
 `"LootTable": []` - this array contains the items of this preset, separated by commas.
