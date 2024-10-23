@@ -1,4 +1,4 @@
-The folder with all mod configs will be created **AUTOMATICALLY** after the **FIRST** start of the server with the mod installed. Your folder will be located at the path:
+`CustomKeycards` folder with all mod configs will be created **AUTOMATICALLY** after the **FIRST** start of the server with the mod installed. Your folder will be located at the path:
 
 `"profiles folder"/CustomKeycards` and will look like this:
 
