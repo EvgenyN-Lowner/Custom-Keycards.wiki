@@ -10,7 +10,7 @@ Custom Keycards is a modification for the game DayZ that adds the mechanics of s
 * [[5] Renaming Keycards](https://github.com/EvgenyN-Lowner/Custom-Keycards/wiki/%5B5%5D-Renaming-Keycards)
 * [[6] Objects Retexture](https://github.com/EvgenyN-Lowner/Custom-Keycards/wiki/%5B6%5D-Objects-Retexture)
 
-## Links
+# Links
 
 [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2810212624) | [Discord](https://discord.gg/Hg9ZFn3Avb) | [Lowner.dev](https://lowner.dev/)
 
