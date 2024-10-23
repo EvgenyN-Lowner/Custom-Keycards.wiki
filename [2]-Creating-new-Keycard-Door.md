@@ -29,7 +29,7 @@ Let's look at the `Keycard Door` itself separately:
 `"NotificationLocationName": "Zelenogorsk"` - Location name that will be used in notification.\
 `"NotificationText": "Keycard Room was unlocked at %1"` - Notification text. `%1` will be replaced by `"NotificationLocationName"`, you can also remove `%1` from text.\
 `"NotificationTime": 15` - Time (in seconds) that notification will be shown to players.\
-`"LootCrates": []` - Loot Crates settings. More details below.
+`"LootCrates": []` - Loot Crates settings. More details [below](https://github.com/EvgenyN-Lowner/Custom-Keycards/wiki/%5B2%5D-Creating-new-Keycard-Door#loot-crates).
 
 ## Loot Crates
 With the `4.1.0` update, Loot Crates have been added to the mod. They are linked to specific Keycard Doors and have different settings. Each Keycard Door can have multiple Loot Crates separated by a comma.
