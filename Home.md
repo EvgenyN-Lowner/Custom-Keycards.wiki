@@ -1,14 +1,16 @@
-# Welcome to the Custom-Keycards wiki!
-Custom Keycards is DayZ mod that adds Keycards. The system is very flexible, has a large number of settings for each specific door, and it can also be used on any map.
+![Imaging checking someones .md raw text...](https://i.imgur.com/SqXY4FU.jpeg) 
 
-Go to any Page on the right for more info.
+# Welcome to the Custom Keycards Wiki.
+Custom Keycards is a modification for the game DayZ that adds the mechanics of special locked doors. In this wiki you can find several guides, in which you can learn how to fill in the configs correctly.
 
-# Links
+* [1] Configs Folder
+* [2] Creating new Keycard Door
+* [3] Adding Building to Keycard System
+* [4] Creating new Loot Table
+* [5] Renaming Keycards
+* [6] Objects Retexture
 
-[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2810212624)
+## Links
 
-[Discord](https://discord.gg/SZqpyX3heE)
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2810212624) | [Discord](https://discord.gg/Hg9ZFn3Avb) | [Lowner.dev](https://lowner.dev/)
 
-[Lowner.dev](https://lowner.dev/2022/09/08/custom-keycards/)
-
-![Imaging checking someones README.md raw text...](https://i.imgur.com/tficKnx.jpg) 
