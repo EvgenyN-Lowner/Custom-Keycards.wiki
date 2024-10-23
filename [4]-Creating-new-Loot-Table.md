@@ -22,7 +22,7 @@ Loot Table Item:
 `"Attachments": []` and  `"Cargo": []` - there's polymorphism involved. The same `Loot Table Item`(s) will be used here as the one you just modified, for easier understanding, see how it is done in the default `0_DefaultLootTable.json`
 
 ## Default `0_DefaultLootTable.json`
-`0_DefaultLootTable.json` is a working config that is created **automatically** if the `LootTables` folder is empty. In this file you can see what a properly filled config looks like (there is only one building with one door in this config, you can add more):
+`0_DefaultLootTable.json` is a working config that is created **automatically** if the `LootTables` folder is empty. In this file you can see what a properly filled config looks like:
 ```json
 {
     "LootTable": [
