@@ -1,4 +1,4 @@
-As of version `4.1.0`, you can add regular buildings on the map to the `Custom Keycards` system. Unlike regular Keycard Doors, you will need the ClassName of the building itself, its XYZ position and the ID of the building door(s) that should open as Keycard Door. To get new data (building className + position and door ID) special item was added that will help you in this, more details below.
+As of version `4.1.0`, you can add regular buildings on the map to the `Custom Keycards` system. Unlike regular Keycard Doors, you will need the ClassName of the building itself, its XYZ position and the ID of the building door(s) that should open as Keycard Door. To get new data (building className + position and door ID) special item was added that will help you in this, more details [below](https://github.com/EvgenyN-Lowner/Custom-Keycards/wiki/%5B3%5D-Adding-Building-to-Keycard-System#getting-building-data-with-evg_customkeycardshelper).
 
 ## .json Files
 You can create an infinite number of `.json` files with different names in the `Static_Locations` folder. All these files will be loaded on server startup (you can check this by looking in your server script.log and finding this line there `SCRIPT : [INFO] [Custom Keycards] Successfully loaded XX static location(s).`)
@@ -31,7 +31,7 @@ Now let's loot at Keycard Door in Keycard Building:
 `"NotificationLocationName": "Zelenogorsk"` - Location name that will be used in notification.\
 `"NotificationText": "Keycard Room was unlocked at %1"` - Notification text. `%1` will be replaced by `"NotificationLocationName"`, you can also remove `%1` from text.\
 `"NotificationTime": 15` - Time (in seconds) that notification will be shown to players.\
-`"LootCrates": []` - Loot Crates settings. More details [below](https://github.com/EvgenyN-Lowner/Custom-Keycards/wiki/%5B2%5D-Creating-new-Keycard-Door#loot-crates).
+`"LootCrates": []` - Loot Crates settings. More details [below](https://github.com/EvgenyN-Lowner/Custom-Keycards/wiki/%5B3%5D-Adding-Building-to-Keycard-System#loot-crates).
 
 ## Loot Crates
 With the `4.1.0` update, Loot Crates have been added to the mod. They are linked to specific Keycard Doors and have different settings. Each Keycard Door can have multiple Loot Crates separated by a comma.
