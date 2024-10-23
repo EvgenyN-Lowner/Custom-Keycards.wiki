@@ -13,13 +13,13 @@ Loot Table Item:
 
 `"SpawnChance": 65.0` - The chance of this item being spawned. Percentage from 0 to 100.\
 `"VariantsClassNames": []` - The ClassName(s) of the item(s) that should spawn. You can add several ClassNames, for example several colours(variants) of the same weapon.\
-`"MinAmount": 1" - Minimum AMOUNT of item to spawn.\
-`"MaxAmount": 2" - Maximum AMOUNT of item to spawn.\
-`"MinQuantity": 0.0" - Minimum QUANTITY of item to spawn. Item quantity works differently depending on the type of item. If it is `WEAPON`, then this value will fill the bolt first and then the internal magazine, for example if quantity is equal to 1, then a cartridge will be pushed in the bolt of the weapon, and if quantity is equal to 5 and the weapon is an SKS, then 1 cartridge will be pushed in the bolt and the other 4 in the internal magazine. If it is `MAGAZINE`, then quantity will be equal to the number of rounds in the magazine. In all other cases Quantity will be equal to the real Quantity of the item, for example if quantity will be equal to 500 and the item is a water bottle, it will be half full because max quantity of vanilla bottle is 1000 in its config.cpp. You can also set the quantity value to -1, then the item will be assigned its max quantity.\
-`"MaxQuantity": 1.0" - Maximum QUANTITY of item to spawn.\
-`"MinHealth": 1" - Minimum HEALTH of item to spawn. Percentage from 0 to 100.\
-`"MaxHealth": 1" - Maximum HEALTH of item to spawn. Percentage from 0 to 100.\
-`"Attachments": []" and  `"Cargo": []" - there's polymorphism involved. The same `Loot Table Item`(s) will be used here as the one you just modified, for easier understanding, see how it is done in the default `0_DefaultLootTable.json`
+`"MinAmount": 1` - Minimum AMOUNT of item to spawn.\
+`"MaxAmount": 2` - Maximum AMOUNT of item to spawn.\
+`"MinQuantity": 0.0` - Minimum QUANTITY of item to spawn. Item quantity works differently depending on the type of item. If it is `WEAPON`, then this value will fill the bolt first and then the internal magazine, for example if quantity is equal to 1, then a cartridge will be pushed in the bolt of the weapon, and if quantity is equal to 5 and the weapon is an SKS, then 1 cartridge will be pushed in the bolt and the other 4 in the internal magazine. If it is `MAGAZINE`, then quantity will be equal to the number of rounds in the magazine. In all other cases Quantity will be equal to the real Quantity of the item, for example if quantity will be equal to 500 and the item is a water bottle, it will be half full because max quantity of vanilla bottle is 1000 in its config.cpp. You can also set the quantity value to -1, then the item will be assigned its max quantity.\
+`"MaxQuantity": 1.0` - Maximum QUANTITY of item to spawn.\
+`"MinHealth": 1` - Minimum HEALTH of item to spawn. Percentage from 0 to 100.\
+`"MaxHealth": 1` - Maximum HEALTH of item to spawn. Percentage from 0 to 100.\
+`"Attachments": []` and  `"Cargo": []` - there's polymorphism involved. The same `Loot Table Item`(s) will be used here as the one you just modified, for easier understanding, see how it is done in the default `0_DefaultLootTable.json`
 
 ## Default `0_DefaultLootTable.json`
 `0_DefaultLootTable.json` is a working config that is created **automatically** if the `LootTables` folder is empty. In this file you can see what a properly filled config looks like (there is only one building with one door in this config, you can add more):
