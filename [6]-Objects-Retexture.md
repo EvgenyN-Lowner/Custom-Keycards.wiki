@@ -48,6 +48,9 @@
 * evg_gateWall
 * evg_gateRoller
 
+**All Military Crates**
+* camo
+
 # Keycard/Holder Retexture
 
 In order to retexture Keycard/Door/Holder, you will need ready-made Keycard/Door/Holder texture. You can make this texture in any image editor convenient for you, using the "templates" that can be downloaded from [this repository.](https://github.com/EvgenyN-Lowner/Custom-Keycards)
@@ -73,7 +76,6 @@ class newKeycard: evg_keycards_base
 	displayName = "New Keycard";
 	descriptionShort = "New Keycard Description";
 	hiddenSelectionsTextures[] = {"superCoolRetexture\Data\Textures\newKeycardTexture.paa"};
-	inventorySlot[] = {"KeycardHolder1","KeycardHolder2","KeycardHolder3","KeycardHolder4","KeycardHolder5","KeycardHolder6"};
 };
 ```
 To retexture Keycard Holder you need to create new Keycard Holder with new name, description, attachments and path to your new texture and material (**hiddenSelectionsTextures[]** and **hiddenSelectionsMaterials[]**)
@@ -85,7 +87,6 @@ class newKeycardHolder: evg_keycards_holder_base
 	descriptionShort = "New Keycard Holder Description";
 	hiddenSelectionsTextures[] = {"superCoolRetexture\Data\Textures\newKeycardHolderTexture.paa"};
 	hiddenSelectionsMaterials[] = {"superCoolRetexture\Data\Textures\newKeycardHolderMaterial.rvmat"};
-	attachments[] = {"KeycardHolder1","KeycardHolder2","KeycardHolder3","KeycardHolder4","KeycardHolder5","KeycardHolder6"};
 };
 ```
 
