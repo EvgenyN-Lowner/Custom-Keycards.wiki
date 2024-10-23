@@ -49,7 +49,7 @@ With the `4.1.0` update, Loot Crates have been added to the mod. They are linked
 ## Getting Building Data with `EVG_CustomKeycardsHelper`
 `EVG_CustomKeycardsHelper` is an item that will help you with getting the building data and its doors id. Just spawn it and while holding it in your hands, walk up to the building, you will see action to get the building data, this data will be copied to your `clipboard`. If you walk up to the door of the building you will get another action, it does nothing but shows the `ID` of the door your character is looking at.
 
-Video of Using EVG_CustomKeycardsHelper.
+Video of using [EVG_CustomKeycardsHelper](https://youtu.be/kTDnqzoQfF4).
 
 ## Default `0_DefaultStaticLocation.json`
 `0_DefaultStaticLocation.json` is a working config that is created **automatically** if the `Static_Locations` folder is empty. In this file you can see what a properly filled config looks like (there is only one building with one door in this config, you can add more):
